@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/refraction-networking/utls v1.8.3-0.20261006222701-ff1b50fbbe9a
 	github.com/xtls/reality v0.0.0-20261014101318-83f621788ca8
-	gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/goptlib v1.6.0
+	gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/goptlib v1.7.0
 )
 
 require (
